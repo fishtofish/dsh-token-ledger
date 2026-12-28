@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" fill="none">
+  <defs>
+    <linearGradient id="tl-preview-bg" x1="8" y1="8" x2="632" y2="292" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#123F3B"/>
+      <stop offset="1" stop-color="#0C2D2A"/>
+    </linearGradient>
+    <clipPath id="tl-preview-clip">
+      <rect x="8" y="8" width="624" height="284" rx="28"/>
+    </clipPath>
+  </defs>
+  <rect x="8" y="8" width="624" height="284" rx="28" fill="url(#tl-preview-bg)" stroke="#2D776E" stroke-width="1.5"/>
+  <g clip-path="url(#tl-preview-clip)">
+    <circle cx="556" cy="42" r="76" fill="#1D9B88" fill-opacity="0.14"/>
+    <circle cx="600" cy="272" r="86" fill="#4FD1B5" fill-opacity="0.08"/>
+    <circle cx="30" cy="250" r="54" fill="#1D9B88" fill-opacity="0.1"/>
+  </g>
+
+  <!-- Ledger card with the estimated CNY spend -->
+  <rect x="38" y="38" width="184" height="224" rx="20" fill="#F5FFFC"/>
+  <rect x="58" y="58" width="56" height="10" rx="5" fill="#1D9B88"/>
+  <rect x="124" y="61" width="44" height="5" rx="2.5" fill="#CBE7DF"/>
+  <circle cx="130" cy="122" r="34" fill="#F2BD58"/>
+  <circle cx="130" cy="122" r="27" stroke="#FBE4AE" stroke-width="2.5"/>
+  <path d="M114 106 L130 123 L146 106 M130 123 V146 M116 128 H144 M116 137 H144" stroke="#0F3D3A" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="58" y="178" width="144" height="8" rx="4" fill="#D9EFE9"/>
+  <rect x="58" y="194" width="106" height="8" rx="4" fill="#D9EFE9"/>
+  <rect x="58" y="210" width="78" height="8" rx="4" fill="#D9EFE9"/>
+  <rect x="58" y="232" width="92" height="14" rx="7" fill="#CDEFE6"/>
+  <circle cx="68" cy="239" r="3" fill="#1D9B88"/>
+  <rect x="76" y="236" width="58" height="6" rx="3" fill="#69BDAE"/>
+
+  <!-- Fourteen-day spend chart -->
+  <rect x="250" y="38" width="352" height="166" rx="20" fill="#174C46" stroke="#2B6B63" stroke-width="1.5"/>
+  <path d="M274 76 H584 M274 110 H584 M274 144 H584" stroke="#3A8178" stroke-width="1.2" stroke-linecap="round" stroke-dasharray="3 8" opacity="0.65"/>
+  <rect x="274" y="184" width="304" height="2" rx="1" fill="#3A8178"/>
+  <rect x="278" y="162" width="14" height="22" rx="5" fill="#4BBFAA" fill-opacity="0.82"/>
+  <rect x="299" y="156" width="14" height="28" rx="5" fill="#4BBFAA" fill-opacity="0.82"/>
+  <rect x="320" y="164" width="14" height="20" rx="5" fill="#4BBFAA" fill-opacity="0.82"/>
+  <rect x="341" y="146" width="14" height="38" rx="5" fill="#4BBFAA" fill-opacity="0.82"/>
+  <rect x="362" y="150" width="14" height="34" rx="5" fill="#4BBFAA" fill-opacity="0.82"/>
+  <rect x="383" y="136" width="14" height="48" rx="5" fill="#4BBFAA" fill-opacity="0.82"/>
+  <rect x="404" y="142" width="14" height="42" rx="5" fill="#4BBFAA" fill-opacity="0.82"/>
+  <rect x="425" y="126" width="14" height="58" rx="5" fill="#4BBFAA" fill-opacity="0.82"/>
+  <rect x="446" y="132" width="14" height="52" rx="5" fill="#4BBFAA" fill-opacity="0.82"/>
+  <rect x="467" y="112" width="14" height="72" rx="5" fill="#4BBFAA" fill-opacity="0.82"/>
+  <rect x="488" y="118" width="14" height="66" rx="5" fill="#4BBFAA" fill-opacity="0.82"/>
+  <rect x="509" y="96" width="14" height="88" rx="5" fill="#5BCDB5" fill-opacity="0.9"/>
+  <rect x="530" y="82" width="14" height="102" rx="5" fill="#5BCDB5" fill-opacity="0.9"/>
+  <rect x="551" y="58" width="14" height="126" rx="5" fill="#F2BD58"/>
+  <circle cx="558" cy="49" r="3.5" fill="#F2BD58"/>
+
+  <!-- Three compact usage indicators -->
+  <rect x="250" y="220" width="112" height="42" rx="12" fill="#14443F" stroke="#2B6B63" stroke-width="1.2"/>
+  <circle cx="266" cy="241" r="5" fill="#4FD1B5"/>
+  <rect x="278" y="233" width="42" height="6" rx="3" fill="#E7FAF5" fill-opacity="0.92"/>
+  <rect x="278" y="245" width="64" height="6" rx="3" fill="#70AFA4"/>
+
+  <rect x="370" y="220" width="112" height="42" rx="12" fill="#14443F" stroke="#2B6B63" stroke-width="1.2"/>
+  <circle cx="386" cy="241" r="5" fill="#F2BD58"/>
+  <rect x="398" y="233" width="46" height="6" rx="3" fill="#E7FAF5" fill-opacity="0.92"/>
+  <rect x="398" y="245" width="56" height="6" rx="3" fill="#70AFA4"/>
+
+  <rect x="490" y="220" width="112" height="42" rx="12" fill="#14443F" stroke="#2B6B63" stroke-width="1.2"/>
+  <circle cx="506" cy="241" r="5" fill="#7ADCC8"/>
+  <rect x="518" y="233" width="38" height="6" rx="3" fill="#E7FAF5" fill-opacity="0.92"/>
+  <rect x="518" y="245" width="66" height="6" rx="3" fill="#70AFA4"/>
+</svg>

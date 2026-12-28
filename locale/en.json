@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Token ledger",
+    "description": "Open Token ledger from the left sidebar to sum DeepSeek token usage across every workspace and conversation, estimate CNY cost with official rates and Beijing-time off-peak/peak pricing, and break it down by workspace and chat. It reads local session logs only; historical usage is repriced with current rates and the official DeepSeek bill remains authoritative.",
+    "detail": "docs/DETAIL.md"
+  }
+}

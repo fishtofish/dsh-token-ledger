@@ -1,0 +1,71 @@
+{
+  "name": "dsh-token-ledger",
+  "version": "1.5.0",
+  "description": "Token ledger for DeepSeek Harness: estimate DeepSeek API spend in CNY across every workspace and conversation.",
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "token-usage",
+    "api-pricing",
+    "cost-estimator"
+  ],
+  "author": "fishtofish",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/fishtofish/dsh-token-ledger.git"
+  },
+  "homepage": "https://github.com/fishtofish/dsh-token-ledger#readme",
+  "bugs": {
+    "url": "https://github.com/fishtofish/dsh-token-ledger/issues"
+  },
+  "license": "MIT",
+  "type": "module",
+  "publishConfig": {
+    "access": "public"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "docs"
+  ],
+  "engines": {
+    "node": ">=22.19",
+    "dsh": "^0.4.0-rc.1"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "check": "node --check index.js && node --check client.js && node --check lib/pricing.js && node --check lib/ledger.js && node --check lib/preferences.js && node --check lib/history.js",
+    "prepack": "npm test"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-session-panel"
+      ]
+    }
+  }
+}

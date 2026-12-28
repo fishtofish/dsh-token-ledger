@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Token 账本",
+    "description": "在左侧栏打开 Token 账本：汇总所有工作区、所有对话的 DeepSeek Token 用量，按官方人民币牌价与北京时间空闲/高峰时段估算费用，并细分到每个工作区与对话。只读取本机会话日志；历史用量按当前牌价重算，实际扣费以 DeepSeek 官方账单为准。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
