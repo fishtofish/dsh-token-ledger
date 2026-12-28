@@ -1,7 +1,7 @@
 /* DSH Client half: 一个侧栏入口和一张全局的 Token 账本页面。 */
 ;(() => {
 window.__ModuleLoader__.load({
-  id: 'dsh-token-ledger',
+  id: '@fishtofish/dsh-token-ledger',
   factory(require) {
     const React = require('react')
     const h = React.createElement

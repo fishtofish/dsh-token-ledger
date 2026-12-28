@@ -2,14 +2,15 @@
 
 All notable changes to **dsh-token-ledger** are recorded here.
 
-## 1.5.0 · 2026-12-28
+## 1.5.0 · 2026-12-29
 
 - Added a plugin-owned persistent history ledger at `<DSH_HOME>/token-ledger/history.json`. Total spend, token totals, calls, the 14-day trend, model breakdown, and workspace/session lists are now computed from this ledger instead of directly from the currently readable DSH logs.
 - Deleting a session in DSH (including with session-manager) now marks its history entry as source-deleted and preserves its cost, tokens, calls, title, and workspace name in all totals and trends. Archived sessions continue to count as present.
 - Added the **History** page to the full ledger, with records grouped by whether their DSH source still exists, plus workspace name, session name, last activity, calls, tokens, cost, and a two-step delete confirmation.
 - Added owner-only `POST /token-ledger/api/history/delete` with strict `sessionId` validation and body-size limits. Deleting a record removes it from totals and writes a tombstone so an existing or reappearing DSH log cannot silently re-import it.
 - History writes are change-driven and atomic via temporary files. A corrupt ledger is backed up as `history.json.corrupt-<timestamp>` and rebuilt from readable logs with a visible warning; a temporarily unreadable log is not mistaken for a deleted source, and saved workspace names survive removal of the DSH workspace registry.
-- Expanded tests to 34 cases covering history persistence, metadata updates, DSH source deletion, plugin-side deletion and tombstones, corrupt-file recovery, stale-log preservation, the new Host API, and repository release materials.
+- Published under the scoped npm name `@fishtofish/dsh-token-ledger` because npm rejects the unscoped `dsh-token-ledger` as too similar to the existing `dsh-tokenledger`. The Cordis patch module name, client module registration id, install docs, and market metadata now use the scoped name.
+- Expanded tests to 35 cases covering history persistence, metadata updates, DSH source deletion, plugin-side deletion and tombstones, corrupt-file recovery, stale-log preservation, the new Host API, repository release materials, and scoped package/client identity consistency.
 
 ## 1.4.0 · 2026-12-28
 

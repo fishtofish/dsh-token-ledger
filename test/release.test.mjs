@@ -10,7 +10,7 @@ const exists = relative => fs.existsSync(path.join(root, relative))
 const pkg = JSON.parse(read('package.json'))
 
 test('发布元数据完整且允许公开发布', () => {
-  assert.equal(pkg.name, 'dsh-token-ledger')
+  assert.equal(pkg.name, '@fishtofish/dsh-token-ledger')
   assert.match(pkg.version, /^\d+\.\d+\.\d+$/)
   assert.equal(pkg.private, undefined)
   assert.equal(pkg.publishConfig?.access, 'public')
@@ -167,7 +167,7 @@ test('仓库协作文件、双平台 CI 与市场投稿材料完整', () => {
   assert.match(ci, /npm pack --dry-run/)
 
   const entry = read('docs/awesome-dsh-plugin-entry.yml')
-  assert.match(entry, /^name: dsh-token-ledger$/m)
+  assert.match(entry, /^name: fishtofish\/dsh-token-ledger$/m)
   assert.match(entry, /^url: https:\/\/github\.com\/fishtofish\/dsh-token-ledger$/m)
   assert.match(entry, /^category: usage$/m)
   assert.match(entry, /^\s+en: \S/m)
@@ -176,7 +176,16 @@ test('仓库协作文件、双平台 CI 与市场投稿材料完整', () => {
   const publishing = read('docs/PUBLISHING.md')
   assert.ok(publishing.includes('data/plugins/fishtofish__dsh-token-ledger.yml'))
   assert.ok(publishing.includes('npm publish --access public'))
-  assert.ok(publishing.includes('git tag -a v1.5.0'))
+  assert.ok(publishing.includes('git tag -a "v<version>"'))
   assert.ok(publishing.includes(pkg.version))
   assert.ok(read('README.md').includes('docs/PUBLISHING.md'))
+})
+
+test('包名、Cordis 模块名与客户端注册 id 保持一致', () => {
+  assert.ok(read('cordis.patch.yml').includes(`name: '${pkg.name}'`), 'cordis.patch.yml name must equal package name')
+  assert.ok(read('client.js').includes(`  id: '${pkg.name}',`), 'client registration id must equal package name')
+  assert.ok(read('index.js').includes("export const name = 'dsh-token-ledger'"), 'host runtime identity stays unscoped')
+  assert.ok(read('README.md').includes(`@fishtofish/dsh-token-ledger`))
+  assert.ok(read('docs/PUBLISHING.md').includes(`@fishtofish/dsh-token-ledger`))
+  assert.ok(read('docs/awesome-dsh-plugin-entry.yml').includes('name: fishtofish/dsh-token-ledger'))
 })

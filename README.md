@@ -1,4 +1,4 @@
-# Token 账本 · dsh-token-ledger
+# Token 账本 · @fishtofish/dsh-token-ledger
 
 把 DSH 中每一次对话的 Token 消耗换算成看得见的人民币。
 
@@ -77,11 +77,11 @@ Host 半区读取 `DSH_HOME/sessions` 与 `DSH_HOME/storages/workspace.json`，�
 
 ## 安装
 
-在 DSH 的 **插件** 页面选择 **添加插件**，然后选择本目录（`dsh-token-ledger`）。发布到 npm 和插件市场后，也可以在 DSH 插件市场搜索 `dsh-token-ledger` 安装。也可以让支持 `plugin_manager` 的会话直接安装该目录。插件适用于 DSH `^0.4.0-rc.1`，需要 Node.js 22.19+ 内置 zstd 支持（桌面版自带运行时满足）。
+在 DSH 的 **插件** 页面选择 **添加插件**，然后选择本目录（`dsh-token-ledger`）。发布到 npm 和插件市场后，也可以在 DSH 插件市场搜索 `@fishtofish/dsh-token-ledger` 安装，或执行 `dsh plugin --profile desktop add @fishtofish/dsh-token-ledger@1.5.0`（把 `desktop` 换成实际 profile 名称；`pnpm` 不会自动选择发布未满 24 小时的版本，刚发布时请写明确版本号）。也可以让支持 `plugin_manager` 的会话直接安装该目录。插件适用于 DSH `^0.4.0-rc.1`，需要 Node.js 22.19+ 内置 zstd 支持（桌面版自带运行时满足）。
 
 ## 发布
 
-包已按公开发布整理：仓库位于 [fishtofish/dsh-token-ledger](https://github.com/fishtofish/dsh-token-ledger)，没有 `private` 限制，声明了 `publishConfig.access = public`、仓库地址、关键词、作者、MIT 许可证，并随包附带英文与中文插件详情页和功能插图。当前没有运行时 npm 依赖，也没有安装脚本。
+包已按公开发布整理：仓库位于 [fishtofish/dsh-token-ledger](https://github.com/fishtofish/dsh-token-ledger)，npm 包名为 `@fishtofish/dsh-token-ledger`（npm 不接受与现有包过于相似的未加 scope 名称）。包没有 `private` 限制，声明了 `publishConfig.access = public`、仓库地址、关键词、作者、MIT 许可证，并随包附带英文与中文插件详情页和功能插图。当前没有运行时 npm 依赖，也没有安装脚本。
 
 完整的 GitHub 推送、npm 发布、tag/Release 和插件市场投稿步骤见 [docs/PUBLISHING.md](docs/PUBLISHING.md)。
 

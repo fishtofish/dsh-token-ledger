@@ -1,5 +1,5 @@
 {
-  "name": "dsh-token-ledger",
+  "name": "@fishtofish/dsh-token-ledger",
   "version": "1.5.0",
   "description": "Token ledger for DeepSeek Harness: estimate DeepSeek API spend in CNY across every workspace and conversation.",
   "keywords": [
