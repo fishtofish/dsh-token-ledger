@@ -11,6 +11,7 @@ All notable changes to **dsh-token-ledger** are recorded here.
 - History writes are change-driven and atomic via temporary files. A corrupt ledger is backed up as `history.json.corrupt-<timestamp>` and rebuilt from readable logs with a visible warning; a temporarily unreadable log is not mistaken for a deleted source, and saved workspace names survive removal of the DSH workspace registry.
 - Published under the scoped npm name `@fishtofish/dsh-token-ledger` because npm rejects the unscoped `dsh-token-ledger` as too similar to the existing `dsh-tokenledger`. The Cordis patch module name, client module registration id, install docs, and market metadata now use the scoped name.
 - Expanded tests to 35 cases covering history persistence, metadata updates, DSH source deletion, plugin-side deletion and tombstones, corrupt-file recovery, stale-log preservation, the new Host API, repository release materials, and scoped package/client identity consistency.
+- Verified compatibility with DSH `0.4.0-rc.2` (2026-12-30): the plugin loads as active, the sidebar entry, main ledger panel and Session panel section are registered, the Host API is served, and a live snapshot reads the current DSH `session.v4.jsonl.zstd` logs without warnings; 35/35 tests pass. `engines.dsh` remains `^0.4.0-rc.1`.
 
 ## 1.4.0 · 2026-12-28
 
