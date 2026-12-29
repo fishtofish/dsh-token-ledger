@@ -148,7 +148,7 @@ test('独立历史账本、历史记录页面与删除接口均已接入', () =>
   assert.ok(readme.includes('history.json'))
 })
 
-test('仓库协作文件、双平台 CI 与市场投稿材料完整', () => {
+test('仓库协作文件、跨平台 CI 与市场投稿材料完整', () => {
   for (const required of [
     '.gitignore', '.github/workflows/ci.yml', 'docs/PUBLISHING.md',
     'docs/awesome-dsh-plugin-entry.yml',
@@ -161,7 +161,9 @@ test('仓库协作文件、双平台 CI 与市场投稿材料完整', () => {
   assert.ok(ignore.includes('*.zip'))
   const ci = read('.github/workflows/ci.yml')
   assert.match(ci, /windows-latest/)
+  assert.match(ci, /ubuntu-latest/)
   assert.match(ci, /macos-latest/)
+  assert.match(ci, /workflow_dispatch/)
   assert.match(ci, /npm test/)
   assert.match(ci, /npm run check/)
   assert.match(ci, /npm pack --dry-run/)
